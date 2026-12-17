@@ -1,0 +1,8 @@
+# Python 3.10 or later. Tested with Python 3.13, torch 2.15, torchvision 0.29, numpy 2.5, matplotlib 3.11, nbconvert 7.17.
+torch
+torchvision
+numpy
+matplotlib
+jupyter
+nbconvert
+ipykernel
