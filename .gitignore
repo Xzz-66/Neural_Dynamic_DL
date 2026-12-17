@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# MNIST download
+data/
+
+# per-run outputs (checkpoints, per-run summaries, diagnostic figures) and queue logs
+results/encoding_study/*/
+!results/encoding_study/figures/
+code/runs/
+*.pt
